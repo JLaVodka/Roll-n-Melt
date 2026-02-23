@@ -40,9 +40,9 @@ MonoBehaviour:
   m_Position:
     serializedVersion: 2
     x: 0
-    y: 113
+    y: 428
     width: 750
-    height: 490
+    height: 175
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 19}
@@ -294,7 +294,7 @@ MonoBehaviour:
     x: 0
     y: 0
     width: 750
-    height: 113
+    height: 428
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
   m_ActualView: {fileID: 21}
@@ -778,9 +778,9 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 242
-    y: 192
+    y: 507
     width: 748
-    height: 464
+    height: 149
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -837,22 +837,22 @@ MonoBehaviour:
       x: 0
       y: 21
       width: 748
-      height: 443
-    m_Scale: {x: 0.38958332, y: 0.38958332}
-    m_Translation: {x: 374, y: 221.5}
+      height: 128
+    m_Scale: {x: 0.11851852, y: 0.11851852}
+    m_Translation: {x: 374, y: 64}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -960.00006
-      y: -568.55615
-      width: 1920.0001
-      height: 1137.1123
+      x: -3155.625
+      y: -540
+      width: 6311.25
+      height: 1080
     m_MinimalGUI: 1
-  m_defaultScale: 0.38958332
-  m_LastWindowPixelSize: {x: 748, y: 464}
+  m_defaultScale: 0.11851852
+  m_LastWindowPixelSize: {x: 748, y: 149}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
@@ -901,20 +901,16 @@ MonoBehaviour:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: -18676
+      - m_Data: 51060
       m_LastClickedID:
-        m_Data: -18676
+        m_Data: 51060
       m_ExpandedIDs:
-      - m_Data: -1392
-      - m_Data: -1378
-      - m_Data: -1344
-      - m_Data: -1330
       - m_Data: -1314
-      - m_Data: 51058
+      - m_Data: 51090
       m_RenameOverlay:
         m_UserAcceptedRename: 0
-        m_Name: LogPanel (1)
-        m_OriginalName: LogPanel (1)
+        m_Name: 
+        m_OriginalName: 
         m_EditFieldRect:
           serializedVersion: 2
           x: 0
@@ -922,10 +918,10 @@ MonoBehaviour:
           width: 0
           height: 0
         m_UserData:
-          m_Data: -13710
+          m_Data: 0
         m_IsWaitingForDelay: 0
         m_IsRenaming: 0
-        m_OriginalEventType: 0
+        m_OriginalEventType: 11
         m_IsRenamingFilename: 0
         m_TrimLeadingAndTrailingWhitespace: 0
         m_ClientGUIView: {fileID: 11}
@@ -960,7 +956,7 @@ MonoBehaviour:
     x: 242
     y: 79
     width: 748
-    height: 87
+    height: 402
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1003,11 +999,11 @@ MonoBehaviour:
       displayed: 1
       id: unity-scene-view-toolbar
       index: 0
-      contents: '{"m_Layout":1,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":-326.0,"y":-179.0},"m_SnapOffsetDelta":{"x":0.0,"y":92.0},"m_FloatingSnapCorner":3,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      contents: '{"m_Layout":1,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":-326.0,"y":-179.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":3,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
       floating: 0
       collapsed: 0
       snapOffset: {x: -326, y: -179}
-      snapOffsetDelta: {x: 0, y: 92}
+      snapOffsetDelta: {x: 0, y: 0}
       snapCorner: 3
       layout: 1
       size: {x: 0, y: 0}
@@ -1696,7 +1692,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Scripts/UIScrpits
+    - Assets/Scripts/Combat
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1706,7 +1702,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Scripts/UIScrpits
+  - Assets/Scripts/Combat
   m_LastFoldersGridSize: 64
   m_LastProjectPath: C:\Users\PC\Documents\GitHub\Roll-n-Melt\Roll-n-Melt
   m_LockTracker:
@@ -1715,16 +1711,16 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 79}
     m_SelectedIDs:
-    - m_Data: 52230
+    - m_Data: 52292
     m_LastClickedID:
-      m_Data: 52230
+      m_Data: 52292
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 52058
-    - m_Data: 52060
-    - m_Data: 52200
-    - m_Data: 52204
-    - m_Data: 52218
+    - m_Data: 52132
+    - m_Data: 52134
+    - m_Data: 52136
+    - m_Data: 52138
+    - m_Data: 52278
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1758,8 +1754,10 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 52058
-    - m_Data: 52060
+    - m_Data: 52132
+    - m_Data: 52134
+    - m_Data: 52136
+    - m_Data: 52138
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1787,9 +1785,9 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: -18676
-    m_LastClickedInstanceID: -18676
-    m_HadKeyboardFocusLastEvent: 1
+    - m_Data: 51060
+    m_LastClickedInstanceID: 51060
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_Data: 75712
     - m_Data: 53016
@@ -1903,7 +1901,7 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_LockTracker:
     m_IsLocked: 0
-  m_LastSelectedObjectID: -18676
+  m_LastSelectedObjectID: 51060
 --- !u!114 &25
 MonoBehaviour:
   m_ObjectHideFlags: 52

@@ -163,6 +163,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 81d7d89c028ad304bb8899714cb6d4a3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BattleManager
+  fighters:
+  - {fileID: 2073626677}
+  - {fileID: 1140106572}
 --- !u!1 &63613528
 GameObject:
   m_ObjectHideFlags: 0
@@ -495,7 +498,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemies
   IdName: Goblin
   statsPanel: {fileID: 2044158912}
-  battleManager: {fileID: 0}
+  battleManager: {fileID: 31884545}
 --- !u!212 &1140106573
 SpriteRenderer:
   serializedVersion: 2
@@ -917,6 +920,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7874726985324977980, guid: b2f217e981b5f144dadadaf577643ceb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 15.755005
+      objectReference: {fileID: 0}
     - target: {fileID: 8105501124385829582, guid: b2f217e981b5f144dadadaf577643ceb, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1063,7 +1070,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Player
   IdName: Player
   statsPanel: {fileID: 4295070709910995080}
-  battleManager: {fileID: 0}
+  battleManager: {fileID: 31884545}
 --- !u!212 &2073626678
 SpriteRenderer:
   serializedVersion: 2
@@ -1158,6 +1165,10 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7874726985324977980, guid: b2f217e981b5f144dadadaf577643ceb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 15.755005
+      objectReference: {fileID: 0}
     - target: {fileID: 8105501124385829582, guid: b2f217e981b5f144dadadaf577643ceb, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1220,7 +1231,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8105501124385829582, guid: b2f217e981b5f144dadadaf577643ceb, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -224.46994
+      value: -224.46997
       objectReference: {fileID: 0}
     - target: {fileID: 8105501124385829582, guid: b2f217e981b5f144dadadaf577643ceb, type: 3}
       propertyPath: m_AnchoredPosition.y
