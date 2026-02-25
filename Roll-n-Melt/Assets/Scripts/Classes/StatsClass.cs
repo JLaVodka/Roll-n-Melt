@@ -4,19 +4,19 @@ public class StatsClass
 {
     public int health;
     public int maxHealth;
-    public int attack;
-    public float Defense;
+    public int Attack;
+    public int Defense;
 
-    public StatsClass(int health, int maxHealth, int attack, float defense)
+    public StatsClass(int health, int maxHealth, int attack, int defense)
     {
         this.health = health;
         this.maxHealth = maxHealth;
-        this.attack = attack;
+        this.Attack = attack;
         this.Defense = defense;
     }
 
     public StatsClass Clone()
     {
-        return new StatsClass(this.health, this.maxHealth, this.attack, this.Defense);
+        return new StatsClass(this.health, this.maxHealth, this.Attack, this.Defense);
     }
 }

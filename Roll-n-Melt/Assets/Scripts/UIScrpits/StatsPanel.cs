@@ -20,19 +20,18 @@ public class StatsPanel : MonoBehaviour
     public void SetHealth(int health, int maxHealth)
     {
         this.healthText.text = $"{health}/{maxHealth}";
-        float healthPercent = (float)health / maxHealth;
+        float healthPercent = (health * 1f) / (maxHealth * 1f);
 
         this.healthSlider.value = healthPercent;
-
-        if (healthPercent < 0.5f)
-        {
-            this.healthFill.color = Color.yellow;
-        }
-        else if (healthPercent < 0.25f)
+        if (healthPercent <= 0.25f)
         {
             this.healthFill.color = Color.red;
         }
-        else
+        else if (healthPercent < 0.5f)
+        {
+            this.healthFill.color = Color.yellow;
+        }
+        else 
         {
             this.healthFill.color = Color.green;
         }
