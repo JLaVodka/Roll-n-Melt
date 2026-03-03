@@ -1,5 +1,7 @@
 using UnityEngine;
 using System.Collections;
+using Unity.VectorGraphics;
+using UnityEngine.SceneManagement;
 
 public enum CombatState
 {
@@ -63,7 +65,7 @@ public class BattleManager : MonoBehaviour
                         {
                             LogPanel.Write($"{fighter.IdName} has been defeated!");
                             this.isCombatActive = false;
-                            
+                            GameManager.Instance.ExitCombat();
                         }
                         else if (this.isCombatActive)
                         {
